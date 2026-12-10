@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Yuliana Ferretiz Meza</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Pantalla de carga -->
+    <div class="carga" id="carga">
+        <p class="carga-texto">Cargando mi universo...</p>
+    </div>
+
+    <!-- Menu fijo arriba -->
+    <header class="encabezado">
+        <div class="logo">Yuli.dev</div>
+
+        <button class="btn-menu" onclick="toggleMenu()">☰</button>
+
+        <nav class="menu" id="menu">
+            <a href="#inicio" onclick="cerrarMenu()">Inicio</a>
+            <a href="#sobre-mi" onclick="cerrarMenu()">Sobre mí</a>
+            <a href="#habilidades" onclick="cerrarMenu()">Habilidades</a>
+            <a href="#proyectos" onclick="cerrarMenu()">Proyectos</a>
+            <a href="#contacto" onclick="cerrarMenu()">Contacto</a>
+        </nav>
+
+        <button class="btn-tema" id="btn-tema" onclick="cambiarTema()">🌙 Modo noche</button>
+    </header>
+
+    <main class="contenedor">
+
+        <!--Inicio -->
+        <section id="inicio" class="seccion hero">
+            <div class="hero-info">
+                <span class="etiqueta">Estudiante de Ingeniería Informática · 7° semestre</span>
+                <h1>Hola, soy Yuliana Ferretiz Meza</h1>
+                <p class="frase">«Entre ideas y código, construyo universos digitales».</p>
+                <p>Desarrolladora web en formación · Redes + Bases de datos + Web</p>
+
+                <div class="botones-hero">
+                    <a href="#proyectos" class="btn-principal">Ver proyectos</a>
+                    <a href="#sobre-mi" class="btn-secundario">Conóceme</a>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-caja">
+                        <strong>+12</strong>
+                        <span>Proyectos</span>
+                    </div>
+                    <div class="stat-caja">
+                        <strong>7°</strong>
+                        <span>Semestre TecNM</span>
+                    </div>
+                    <div class="stat-caja">
+                        <strong>B1</strong>
+                        <span>Inglés</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre mi -->
+        <section id="sobre-mi" class="seccion">
+            <h2>Sobre mí</h2>
+            <div class="sobre-mi-grid">
+                <div class="caja-info">
+                    <h3>Un poco de mi historia</h3>
+                    <p>
+                        Soy estudiante de séptimo semestre de Ingeniería Informática en el Instituto Tecnológico Superior de Rioverde (TecNM).
+                        Me gusta crear soluciones digitales, desarrollar proyectos web y transformar ideas en experiencias funcionales.
+                    </p>
+                    <p>
+                        Disfruto combinar la lógica de la programación con la creatividad del diseño. Actualmente estoy enfocando mi camino en el desarrollo web, especialmente con Angular y WordPress.
+                    </p>
+                </div>
+
+                <div class="caja-info">
+                    <h3>Datos rápidos</h3>
+                    <ul>
+                        <li><strong>Ubicación:</strong> Rio Verde, San Luis Potosí, México</li>
+                        <li><strong>Idiomas:</strong> Español (nativo) e Inglés (B1)</li>
+                        <li><strong>Experiencia laboral:</strong> Asociada de ventas y apoyo en capacitación de sistema de registro y control de ventas</li>
+                        <li><strong>Meta:</strong> Seguir aprendiendo PHP, WordPress, React y postular a la beca GOALS 2027</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades" class="seccion">
+            <h2>Mis Habilidades</h2>
+
+            <div class="filtros">
+                <span>Filtrar por:</span>
+                <button class="btn-filtro activo" onclick="filtrarHabilidades('todas', this)">Todas</button>
+                <button class="btn-filtro" onclick="filtrarHabilidades('frontend', this)">Frontend</button>
+                <button class="btn-filtro" onclick="filtrarHabilidades('movil', this)">Móvil</button>
+                <button class="btn-filtro" onclick="filtrarHabilidades('backend', this)">Backend y Datos</button>
+                <button class="btn-filtro" onclick="filtrarHabilidades('redes', this)">Redes</button>
+                <button class="btn-filtro" onclick="filtrarHabilidades('herramientas', this)">Herramientas</button>
+            </div>
+
+            <div class="grid-tarjetas">
+                <div class="tarjeta-habilidad frontend">
+                    <h3>Frontend</h3>
+                    <p>HTML, CSS (Grid, Flexbox, diseño responsivo), JavaScript y Angular (componentes, consumo de APIs como PokeAPI).</p>
+                </div>
+
+                <div class="tarjeta-habilidad movil">
+                    <h3>Desarrollo Móvil</h3>
+                    <p>Flutter / Dart: pantallas, widgets reutilizables, navegación inferior y paso de datos con callbacks.</p>
+                </div>
+
+                <div class="tarjeta-habilidad backend">
+                    <h3>Backend y Datos</h3>
+                    <p>Python (programación orientada a objetos), MySQL (procedimientos almacenados, triggers, privilegios) y ODL / OQL.</p>
+                </div>
+
+                <div class="tarjeta-habilidad redes">
+                    <h3>Redes y Servidores</h3>
+                    <p>Topologías en Cisco Packet Tracer, NAT, DNS interno con BIND9, SSH seguro (ed25519, fail2ban), Debian 13 y Windows 11.</p>
+                </div>
+
+                <div class="tarjeta-habilidad herramientas">
+                    <h3>Herramientas</h3>
+                    <p>VS Code, GitHub, Figma, Canva, AutoCAD, XAMPP y Flask.</p>
+                </div>
+
+                <div class="tarjeta-habilidad herramientas">
+                    <h3>Habilidades Blandas</h3>
+                    <p>Trabajo en equipo, exposiciones y presentaciones, documentación técnica y atención al cliente.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos -->
+        <section id="proyectos" class="seccion">
+            <div class="proyectos-cabecera">
+                <h2>Proyectos</h2>
+                <span class="contador-proyectos" id="contador-proyectos">Mostrando 6 proyectos</span>
+            </div>
+
+            
+            <div class="grid-tarjetas">
+                <div class="tarjeta-proyecto">
+                    <span class="categoria-tag">Frontend / Web</span>
+                    <h3>Lanzy Art</h3>
+                    <p>Web educativa de dibujo e interacción para niños de 6 a 12 años. Combina programación, bases de datos y planeación.</p>
+                </div>
+
+                <div class="tarjeta-proyecto">
+                    <span class="categoria-tag">Frontend</span>
+                    <h3>CodeClash Arena</h3>
+                    <p>Portal de desafíos para un torneo de programación en el ITSRV usando HTML, CSS y JavaScript puro con filtros por nivel.</p>
+                </div>
+
+                <div class="tarjeta-proyecto">
+                    <span class="categoria-tag">Backend y Datos</span>
+                    <h3>Sistema de Inventario</h3>
+                    <p>Sistema de información en equipo para un taller de refacciones con enfoque en funcionalidad, usabilidad y seguridad.</p>
+                </div>
+
+                <div class="tarjeta-proyecto">
+                    <span class="categoria-tag">Móvil</span>
+                    <h3>Cotizador de Envíos (Flutter)</h3>
+                    <p>App con pantalla de cotización y resultado, widgets reutilizables y barra de navegación inferior.</p>
+                </div>
+
+                <div class="tarjeta-proyecto">
+                    <span class="categoria-tag">Frontend</span>
+                    <h3>El Observatorio</h3>
+                    <p>Dashboard creativo con tema de cielo nocturno y fondo de estrellas interactivo hecho con HTML, CSS y JS.</p>
+                </div>
+
+                <div class="tarjeta-proyecto">
+                    <span class="categoria-tag">Redes y Servidores</span>
+                    <h3>Prácticas de Redes</h3>
+                    <p>Configuración de servidor DNS interno con BIND9, NAT y acceso remoto seguro por SSH.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="seccion">
+            <h2>Contacto</h2>
+            <div class="caja-contacto">
+                <p>¿Tienes algún proyecto o duda? Puedes escribirme directamente a mi correo:</p>
+                <p class="correo">yulianaferretiz212@gmail.com</p>
+                <p>Rio Verde, San Luis Potosí, México</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Boton fijo abajo -->
+    <a href="#contacto" class="btn-flotante">Hablemos</a>
+
+    <footer class="pie">
+        <p>Portafolio de Yuliana Ferretiz Meza · 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
